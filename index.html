@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lantianyou.com</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --page-bg: #000000;
+        --glow: rgba(125, 147, 194, 0.18);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background:
+          radial-gradient(circle at 50% 20%, rgba(16, 24, 40, 0.8), transparent 42%),
+          var(--page-bg);
+      }
+
+      body {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        padding: 24px;
+      }
+
+      img {
+        display: block;
+        width: min(82vmin, 730px);
+        max-width: 100%;
+        height: auto;
+        user-select: none;
+        -webkit-user-drag: none;
+        filter: drop-shadow(0 0 28px var(--glow));
+      }
+    </style>
+  </head>
+  <body>
+    <img src="/moon.0352.jpg" alt="Moon" />
+  </body>
+</html>
